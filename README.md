@@ -1,0 +1,1 @@
+# lottoiq public copy file
